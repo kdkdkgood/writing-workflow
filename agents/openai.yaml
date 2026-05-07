@@ -1,0 +1,4 @@
+interface:
+  display_name: "学位论文写作工作流"
+  short_description: "顺序规划+审稿预检+规范写作+写后复审的学位论文工作流"
+  default_prompt: "请按学位论文写作工作流撰写或改写以下内容。"
